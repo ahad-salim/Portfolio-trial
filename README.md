@@ -34,10 +34,11 @@ ahad-portfolio/
 ## How to Run
 
 1. Clone this repository:
-```bash
+in your bash, type
 git clone https://github.com/your-username/ahad-portfolio.git
 2. Open the project folder.
 3. Open index.html in your browser.
+
 
 ## Author
 
